@@ -16,6 +16,7 @@ concurrency:
 jobs:
   keep-alive-job:
     runs-on: ubuntu-latest
+    environment: main-credentials
     timeout-minutes: 15
     
     steps:
